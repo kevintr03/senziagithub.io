@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SENZIA Beauty & Care | Bienestar y Estética</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              senzia: {
+                beige: '#FAF7F2',
+                nude: '#F8E9E2',
+                taupe: '#4A3F35',
+                gold: '#B59458',
+                soft: '#FFFFFF',
+              }
+            },
+            fontFamily: {
+              serif: ['Cormorant Garamond', 'serif'],
+              sans: ['Montserrat', 'sans-serif'],
+            },
+            animation: {
+              'reveal': 'reveal 2s cubic-bezier(0.19, 1, 0.22, 1) forwards',
+              'video-fade': 'fadeIn 3s ease-in forwards',
+            },
+            keyframes: {
+              reveal: {
+                '0%': { opacity: '0', transform: 'translateY(40px) scale(0.98)' },
+                '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --transition-speed: 1s;
+      }
+      body {
+        background-color: #FAF7F2;
+        color: #4A3F35;
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: #FAF7F2; }
+      ::-webkit-scrollbar-thumb { background: #B59458; border-radius: 10px; }
+
+      .reveal-on-scroll {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: transform, opacity;
+      }
+      .reveal-on-scroll.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .video-vignette {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle, rgba(0,0,0,0) 0%, rgba(0,0,0,0.2) 100%);
+        z-index: 1;
+      }
+
+      .page-wrap {
+        transition: opacity var(--transition-speed) cubic-bezier(0.4, 0, 0.2, 1), 
+                    transform var(--transition-speed) cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .nav-blur {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-CGsialTn.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
